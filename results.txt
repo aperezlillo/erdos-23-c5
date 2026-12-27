@@ -1,0 +1,6 @@
+order 7 checked separately, bound 1
+0 {'profiles k=1': 5, 'finite boxes': 1621, 'coarse boxes': 27700, 'refined boxes': 144, 'profiles k=2': 52, 'small boxes': 1196}
+1 {'profiles k=0': 1, 'tight witnesses of size 1': 7770, 'tight witnesses of size 2': 6, 'profiles k=1': 15, 'finite boxes': 5160, 'coarse boxes': 53449, 'refined boxes': 1500, 'profiles k=2': 95, 'small boxes': 1436}
+2 {'profiles k=0': 3, 'tight witnesses of size 1': 23324, 'tight witnesses of size 2': 4, 'profiles k=1': 35, 'finite boxes': 8498, 'coarse boxes': 93788, 'refined boxes': 1980, 'profiles k=2': 158, 'small boxes': 1632}
+3 {'profiles k=1': 10, 'finite boxes': 3748, 'coarse boxes': 38384, 'refined boxes': 1168, 'profiles k=2': 69, 'small boxes': 2210}
+4 {'profiles k=0': 1, 'tight witnesses of size 1': 7770, 'tight witnesses of size 2': 6, 'profiles k=1': 25, 'finite boxes': 11371, 'coarse boxes': 70910, 'refined boxes': 8508, 'profiles k=2': 121, 'small boxes': 2600}

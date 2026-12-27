@@ -1,0 +1,4 @@
+Profiles 5 90 495
+Orthants 38880
+Finite leaves 32904
+Tail leaves 7037

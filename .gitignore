@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+actual.txt
+*.actual
+/replay
+/exact
